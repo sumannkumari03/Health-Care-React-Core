@@ -1,0 +1,6 @@
+@Health_Care_React_Core_HostAddress = http://localhost:5052
+
+GET {{Health_Care_React_Core_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
